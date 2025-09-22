@@ -1,0 +1,93 @@
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #87cefa;
+      font-family: "Poppins", sans-serif;
+    }
+
+.calculator {
+  width: 320px;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+
+}
+
+/* Light mode */
+.calculator.light {
+  background: #ffffff;
+  color: #000000;
+}
+
+/* Dark mode */
+.calculator.dark {
+  background: #1e1e1e;
+  color: #f5f5f5;
+}
+
+.mode-toggle {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #007bff;
+  color: #fff;
+  font-size: 14px;
+}
+
+.display {
+  background: rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 10px;
+  text-align: right;
+  margin-bottom: 10px;
+}
+
+.input {
+  font-size: 18px;
+}
+
+.result {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+}
+
+button:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+.equals {
+  grid-row: span 2;
+  background: #28a745;
+  color: white;
+}
+
+
+
+.elementclass[onclick="appendValue('0)"] {
+  background: #ffc107;
+  color: #fff;
+}
+
+
+
