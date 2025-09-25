@@ -4,7 +4,7 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
 
 plugins: [react()],
-  base: '/my-react-app/',
+  base: '/skyler-portfoli/',
   build: {
     chunkSizeWarningLimit: 1000, // ✅ number, not "npm"
     rollupOptions: {
